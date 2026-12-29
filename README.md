@@ -59,4 +59,3 @@ Currently under development.
 Created as a machine learning and mobile development project.
 
 Project Name: SmartRoute AI
- 
